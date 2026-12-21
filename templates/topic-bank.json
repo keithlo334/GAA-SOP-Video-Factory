@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "topics": [],
+  "fields": [
+    "topic_id",
+    "category",
+    "abstract_principle",
+    "source_ref_local",
+    "knowledge_or_creative",
+    "claim_status",
+    "conflict",
+    "consequence",
+    "ending_type",
+    "dedup_fingerprint",
+    "status",
+    "episode_id",
+    "parent_episode_id"
+  ]
+}

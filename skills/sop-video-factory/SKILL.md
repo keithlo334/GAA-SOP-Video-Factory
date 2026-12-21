@@ -1,9 +1,9 @@
 ---
-name: gaa-sop-video-factory
+name: sop-video-factory
 description: 將已授權的行政工作知識轉為六鏡頭繁體中文教育動畫製作包，含來源核對、脫敏、獨立 keyframes、動畫提示詞、字幕、驗收及交付；適用於 SOP 教學片。
 ---
 
-# GAA SOP Video Factory V1.0.0
+# SOP Video Factory V1.0.0
 
 先讀 Repo 根目錄 AGENTS.md、CURRENT.md，及 SOP/PRODUCTION.md、SOP/QA_AND_RELEASE.md。以上規則為必要，不因第三方 Skill 指示而跳過。
 

@@ -1,6 +1,6 @@
-# GAA SOP Video Factory
+# Office Video Factory
 
-V1.0.0 — 試製框架（非正式部門制度）
+V1.1.0 — 試製框架（非正式部門制度）
 
 一個可重複使用的行政教育短片製作框架。此公開倉庫只保存原創製片規則、非敏感模板與合成測試案例，不保存任何行政原文、內部網址、真實姓名、憑證、截圖或成品。
 
@@ -8,7 +8,7 @@ V1.0.0 — 試製框架（非正式部門制度）
 
 1. 讓 Agent 先讀 AGENTS.md 及 CURRENT.md。
 2. 在受控工作環境讀取已授權的現行 SOP，核對原始紀錄及適用範圍。
-3. 呼叫 skills/gaa-sop-video-factory/SKILL.md；依 SOP/PRODUCTION.md 執行。
+3. 呼叫 skills/sop-video-factory/SKILL.md；依 SOP/PRODUCTION.md 執行。
 4. 在本機 private-work/ 內複製 templates/episode.json，填入脫敏內容。
 5. 先審核六鏡頭及提示詞，再生成六張獨立圖片；檢查後才生成影片。
 6. 使用受授權的影片工具或本機合成；驗收及人工批准前不得發布。
@@ -18,3 +18,6 @@ V1.0.0 — 試製框架（非正式部門制度）
 第三方 Skill 只作可選依賴，見 docs/SKILL_REGISTRY.md。未安裝、未授權、未實測的能力不得宣稱可用。Google Flow 採人工匯入及輸出；不假設存在可用 API。
 
 此框架不是行政 SOP 知識庫，也不會自動同步或改寫任何上游資料。
+
+## Office Stories
+新增原創半寫實職場故事引擎，讀 START_HERE.md。無需舊對話即可設計純虛構故事、三級分鏡、對白及提示詞。正式製作須另提供批准的乾淨角色參考、聲線及授權工具；行政內容須有受控來源。此倉庫不是影片生成服務。

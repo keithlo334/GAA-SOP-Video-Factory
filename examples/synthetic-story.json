@@ -1,0 +1,233 @@
+{
+  "engine": "office-stories",
+  "episode_id": "SYNTHETIC-TEST-001",
+  "revision": "v001",
+  "master_prompt_version": "1.0",
+  "character_bible_version": "1.0",
+  "category": "DAILY",
+  "title": "兩張便利貼（完全虛構結構測試）",
+  "level": "L2",
+  "status": "DRAFT",
+  "source_type": "SYNTHETIC",
+  "learning_goal": "重複前先核對",
+  "conflict": "兩張相同貼紙",
+  "ending_type": "humor",
+  "parent_episode_id": null,
+  "source_review": {
+    "workflow_version": "",
+    "snapshot_version": "",
+    "sop_version": "",
+    "notion_status": "NOT_RUN",
+    "disclosure_status": "NOT_RUN",
+    "approval_status": "REVIEW_REQUIRED"
+  },
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "target_duration_seconds": 48
+  },
+  "characters": [
+    "CHAR-G001"
+  ],
+  "shots": [
+    {
+      "id": "SH001",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "望住兩張空白便利貼",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "咦，點解有兩張？",
+      "subtitle_zh_hant": "咦，點解有兩張？",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 望住兩張空白便利貼, 16:9, no text",
+      "motion_prompt": "概念測試：望住兩張空白便利貼，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH002",
+      "start_seconds": 8,
+      "end_seconds": 16,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "拿起第一張",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium close-up",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "我記得寫過㗎。",
+      "subtitle_zh_hant": "我記得寫過㗎。",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 拿起第一張, 16:9, no text",
+      "motion_prompt": "概念測試：拿起第一張，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH003",
+      "start_seconds": 16,
+      "end_seconds": 24,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "發現第二張相同便利貼",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "原來真係重複咗。",
+      "subtitle_zh_hant": "原來真係重複咗。",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 發現第二張相同便利貼, 16:9, no text",
+      "motion_prompt": "概念測試：發現第二張相同便利貼，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH004",
+      "start_seconds": 24,
+      "end_seconds": 32,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "停低思考",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium close-up",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "唔好急住再做一次。",
+      "subtitle_zh_hant": "唔好急住再做一次。",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 停低思考, 16:9, no text",
+      "motion_prompt": "概念測試：停低思考，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH005",
+      "start_seconds": 32,
+      "end_seconds": 40,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "將兩張貼紙並排",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "先核對清楚。",
+      "subtitle_zh_hant": "先核對清楚。",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 將兩張貼紙並排, 16:9, no text",
+      "motion_prompt": "概念測試：將兩張貼紙並排，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH006",
+      "start_seconds": 40,
+      "end_seconds": 48,
+      "character_ids": [
+        "CHAR-G001"
+      ],
+      "evidence_ids": [],
+      "action": "笑着收好其中一張",
+      "continuity": "同一桌面、兩張空白貼紙、服裝燈光一致",
+      "shot_size": "medium close-up",
+      "camera": "eye-level static",
+      "lighting": "soft daylight",
+      "dialogue_yue": "今次慳返一張紙。",
+      "subtitle_zh_hant": "今次慳返一張紙。",
+      "still_prompt": "Concept only, original cinematic 3D cartoon fictional clerk, black glasses, blue shirt, neutral desk, 笑着收好其中一張, 16:9, no text",
+      "motion_prompt": "概念測試：笑着收好其中一張，穩定機位、自然動作",
+      "negative_prompt": "no logos, text, badge, extra people, face drift",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    }
+  ],
+  "release": {
+    "qa": "NOT_RUN",
+    "approved_by": "",
+    "approved_at": ""
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "engine": "office-stories",
+  "episode_id": "OS-EP0000",
+  "revision": "v001",
+  "master_prompt_version": "1.0",
+  "character_bible_version": "1.0",
+  "category": "",
+  "title": "",
+  "level": "L2",
+  "status": "DRAFT",
+  "source_type": "",
+  "learning_goal": "",
+  "conflict": "",
+  "ending_type": "",
+  "parent_episode_id": null,
+  "source_review": {
+    "workflow_version": "",
+    "snapshot_version": "",
+    "sop_version": "",
+    "notion_status": "NOT_RUN",
+    "disclosure_status": "NOT_RUN",
+    "approval_status": "REVIEW_REQUIRED"
+  },
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "target_duration_seconds": 48
+  },
+  "characters": [],
+  "shots": [
+    {
+      "id": "SH001",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH002",
+      "start_seconds": 8,
+      "end_seconds": 16,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH003",
+      "start_seconds": 16,
+      "end_seconds": 24,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH004",
+      "start_seconds": 24,
+      "end_seconds": 32,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH005",
+      "start_seconds": 32,
+      "end_seconds": 40,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH006",
+      "start_seconds": 40,
+      "end_seconds": 48,
+      "character_ids": [],
+      "evidence_ids": [],
+      "action": "",
+      "continuity": "",
+      "shot_size": "",
+      "camera": "",
+      "lighting": "",
+      "dialogue_yue": "",
+      "subtitle_zh_hant": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "image": {
+        "path": "",
+        "sha256": "",
+        "width": null,
+        "height": null,
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "sha256": "",
+        "actual_duration_seconds": null,
+        "qa": "NOT_RUN"
+      }
+    }
+  ],
+  "release": {
+    "qa": "NOT_RUN",
+    "approved_by": "",
+    "approved_at": ""
+  }
+}
