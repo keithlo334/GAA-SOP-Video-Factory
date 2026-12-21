@@ -1,0 +1,214 @@
+{
+  "factory_version": "1.0.0",
+  "episode_id": "EP000",
+  "revision": "v001",
+  "status": "DRAFT",
+  "title": "",
+  "learning_goal": "",
+  "audience": "",
+  "source_review": {
+    "workflow_version": "",
+    "snapshot_version": "",
+    "sop_version": "",
+    "notion_status": "NOT_RUN",
+    "approval_status": "REVIEW_REQUIRED",
+    "disclosure_status": "NOT_RUN"
+  },
+  "format": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "language": "yue-Hant",
+    "subtitle_language": "zh-Hant",
+    "target_duration_seconds": 48
+  },
+  "visual_bible": {
+    "style": "3D educational animation",
+    "characters": [],
+    "location": "",
+    "props": [],
+    "continuity": ""
+  },
+  "shots": [
+    {
+      "id": "SH001",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "beat": "情境",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH002",
+      "start_seconds": 8,
+      "end_seconds": 16,
+      "beat": "準備",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH003",
+      "start_seconds": 16,
+      "end_seconds": 24,
+      "beat": "核對",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH004",
+      "start_seconds": 24,
+      "end_seconds": 32,
+      "beat": "執行",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH005",
+      "start_seconds": 32,
+      "end_seconds": 40,
+      "beat": "確認",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    },
+    {
+      "id": "SH006",
+      "start_seconds": 40,
+      "end_seconds": 48,
+      "beat": "回顧",
+      "action": "",
+      "evidence_ids": [],
+      "character_ids": [],
+      "shot_size": "",
+      "camera": "",
+      "still_prompt": "",
+      "motion_prompt": "",
+      "negative_prompt": "",
+      "voiceover_yue": "",
+      "subtitle_zh_hant": "",
+      "image": {
+        "path": "",
+        "width": null,
+        "height": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      },
+      "clip": {
+        "path": "",
+        "actual_duration_seconds": null,
+        "sha256": "",
+        "qa": "NOT_RUN"
+      }
+    }
+  ],
+  "release": {
+    "qa_status": "NOT_RUN",
+    "approved_by": "",
+    "approved_at": ""
+  }
+}

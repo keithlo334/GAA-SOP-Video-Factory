@@ -1,0 +1,23 @@
+# Private production workspace — never commit
+/private-work/
+/outputs/
+/assets/
+/renders/
+/exports/
+/episodes/
+/node_modules/
+.env
+.env.*
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+*.docx
+*.xlsx
+__pycache__/
+.DS_Store
