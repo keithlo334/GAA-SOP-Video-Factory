@@ -2,8 +2,8 @@
   "engine": "office-stories",
   "episode_id": "OS-EP0000",
   "revision": "v001",
-  "master_prompt_version": "1.0",
-  "character_bible_version": "1.0",
+  "master_prompt_version": "1.1",
+  "character_bible_version": "1.2",
   "category": "",
   "title": "",
   "level": "L2",
@@ -58,7 +58,11 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     },
     {
       "id": "SH002",
@@ -88,7 +92,11 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     },
     {
       "id": "SH003",
@@ -118,7 +126,11 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     },
     {
       "id": "SH004",
@@ -148,7 +160,11 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     },
     {
       "id": "SH005",
@@ -178,7 +194,11 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     },
     {
       "id": "SH006",
@@ -208,12 +228,35 @@
         "sha256": "",
         "actual_duration_seconds": null,
         "qa": "NOT_RUN"
-      }
+      },
+      "motion_action_ids": [],
+      "motion_start_state": "",
+      "motion_end_state": "",
+      "motion_render_status": "NOT_RUN"
     }
   ],
   "release": {
     "qa": "NOT_RUN",
     "approved_by": "",
     "approved_at": ""
+  },
+  "production_owners": {
+    "story": "ChatGPT",
+    "storyboard": "ChatGPT",
+    "images": "ChatGPT",
+    "motion_design": "ChatGPT",
+    "motion_render": "ChatGPT (authorized tools only)",
+    "post_production": "Muse"
+  },
+  "handoff": {
+    "status": "DRAFT",
+    "mode": "MOTION",
+    "manifest_path": "",
+    "timeline_path": "",
+    "subtitles_path": "",
+    "voice_script_path": "",
+    "preproduction_qa_path": "",
+    "actual_clips_verified": false,
+    "still_only_user_approved": false
   }
 }

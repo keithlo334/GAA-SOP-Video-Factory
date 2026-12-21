@@ -1,4 +1,4 @@
-# Agent 執行規則 V1.1.0
+# Agent 執行規則 V1.2.0
 
 - 任務開始讀本 Repo 的 CURRENT.md、SOP/PRODUCTION.md、SOP/QA_AND_RELEASE.md；行政內容另在受控環境讀取上游現行 AGENTS.md / CURRENT.md，核對現行快照及 Notion 唯讀相關紀錄。上游位置由受控設定提供，本 Repo 不記錄內部網址。
 - 上游規則優先；原始紀錄永久唯讀。未核實行政內容只可作分析草稿；法律、權限、保密及正式行政程序須核實澳門官方規範及有效書面指示。衝突不得自行補全。
@@ -11,4 +11,7 @@
 - 報告須列製片版本、上游流程版本、SOP 版本、Notion 核對狀態、各閘門結果及未核實事項。
 
 ## 雙引擎
-原教學流程保留。Office Stories 讀 START_HERE.md、MASTER_PROMPT_V1.0.md、角色及美術規格、題材引擎與兩份故事SOP，按三級鏡數覆寫固定六鏡，其餘安全門檻不降低。未有獲准知識來源只做完全虛構示例。不得提交原始知識、內部識別、原始人物設計板或實際素材。Agent 自主製作限已授權範圍；首次角色及聲線、永久修改、重大風險、外部披露、費用、第三方安裝及正式發布仍需批准。
+原教學流程保留。Office Stories 讀 START_HERE.md、MASTER_PROMPT_V1.1.md、角色及美術規格、題材引擎與兩份故事SOP，按三級鏡數覆寫固定六鏡，其餘安全門檻不降低。未有獲准知識來源只做完全虛構示例。不得提交原始知識、內部識別、原始人物設計板或實際素材。Agent 自主製作限已授權範圍；新增角色及首次聲線、永久修改、重大風險、外部披露、費用、第三方安裝及正式發布仍需批准。
+
+## V1.2 Office Stories 工序與角色
+使用者已批准六位虛構角色造型及動作方向；讀 CHARACTER_BIBLE_V1.2.md、characters/character-registry.json、characters/MOTION_LIBRARY.md、characters/CONSISTENCY_RULES.md、MUSE_HANDOFF.md。ChatGPT擁有前期創作、逐鏡圖像及動態設計/生成（如已授權可用）；Muse只負責後期。若缺工具或圖像則交實際已有部分，不能宣稱完整製片。允許公開本Repo獲使用者明確批准、無內部識別的虛構角色預覽，其他實際劇本、工作素材及原始資料仍禁止提交。角色預覽為低解像度裁切；正式參考使用另行交接的完整圖庫。main未變更。

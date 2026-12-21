@@ -1,9 +1,10 @@
-# VF-SOP-003 V1.0
-故事引擎只覆寫鏡數及敘事模板，原教學引擎保留。
-G0：來源、權限、脫敏、披露、風險及工具費用檢查；缺證據阻塞主張，純虛構標記。
-G1：去重選題、梗概、三級分鏡、角色道具連戲、對白試讀、逐鏡提示詞、內容核對；首次角色聲線、重大風險及正式行政內容人工審核。
-G2：N張獨立keyframes、核准乾淨參考、實際尺寸/原生或放大/雜湊/工具/prompt/目視驗收；總覽用已驗收圖片拼接。
-G3：獲准工具逐鏡動畫，Flow人工匯入、貼motion prompt、預覽、匯出；實際時長、缺陷；靜態輕運鏡備選需標明，不冒充影片生成。
-G4：合成、合法聲音、繁中SRT、實際播放、尺寸/fps/編碼/音軌/時間核對。
-G5：QA、修正、重測、交付，正式發布另批准。
-本機 private-work/office-stories/OS-EPxxxx/v001/：brief.md、evidence.md、episode.json、bible-reference.json、script.md、prompts/、keyframes/、clips/、audio/、subtitles.srt、manifest.json、qa.md、render.mp4（只列實際存在）。同鏡重做遞增版本，預設兩次自動修正後報阻塞。
+# VF-SOP-003 V1.2 — ChatGPT 前期 / Muse 後期
+原教學引擎保留，Office Stories專用。共同保密及來源閘門不得降低。
+G0 ChatGPT：權限、來源、脫敏、披露、風險、工具費用，純虛構標記。
+G1 ChatGPT：去重、劇本、對白、分鏡、人物、表情、動作、鏡頭、時間軸。依認可六人registry及Motion Library；新角色、聲線、重大風險及正式行政內容人工審核。
+G2 ChatGPT：逐鏡獨立圖，完整核准角色參考、尺寸/原生或放大/雜湊/工具/prompt/目視驗收；總覽只用合格圖拼接，角色板不充當分鏡。
+G3 ChatGPT：人物及鏡頭動態設計、用已授權可用動態工具生成；記錄實際片段、時長、缺陷。無工具標BLOCKED，不交給Muse重新創作，不冒充實際動畫。必要時經批准靜態後期。
+H ChatGPT → Muse：按 MUSE_HANDOFF.md 實際檔案、manifest、SRT、時間軸及QA交接；缺件退回ChatGPT。
+G4 Muse：剪接、合法配音/音效/音樂、繁中字幕、輸出、播放及規格核對；不得改動人物、劇情及預定表演。
+G5 雙方：按缺陷歸屬修正重測，完整影片QA；正式發布另批准。
+本地 private-work/office-stories/OS-EPxxxx/v001/，保存每輪及實際檔案，預設兩次自動修正後報阻塞。

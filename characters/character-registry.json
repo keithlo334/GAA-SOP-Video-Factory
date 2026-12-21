@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.2.0",
+  "approval_date": "2026-12-21",
+  "approval_scope": "fictional appearance, expression and motion direction only",
+  "canonical_ids": "CHAR-G001–CHAR-G006",
+  "full_reference_package": "Office_Stories_Character_Library_V1.2.zip (user-supplied separately; not stored in repository)",
+  "asset_limit": "Repository preview portraits are downsampled crops, not independent high-resolution multi-view renderings.",
+  "characters": [
+    {
+      "id": "CHAR-G001",
+      "name": "G先生",
+      "english_name": "Mr. G",
+      "role": "有經驗普通行政人員、善觀察、務實幽默、會反思",
+      "age": "約40歲",
+      "appearance": "自然黑色側分短髮、黑框矩形眼鏡、親和成熟臉、淺藍長袖恤衫、深炭色長褲、棕色皮帶鞋、深色智能手錶",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "開心",
+        "思考",
+        "驚訝",
+        "無奈",
+        "苦笑",
+        "自信"
+      ],
+      "default_actions": [
+        "托下巴思考",
+        "微笑、推眼鏡",
+        "坐姿核對文件",
+        "抬眉、無奈、自嘲"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon East Asian male office administrator around 40, dark side-parted hair, rectangular black glasses, friendly mature face, light blue shirt, charcoal trousers, brown belt and shoes, dark smartwatch",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G001/preview.webp",
+        "width": 120,
+        "height": 136,
+        "git_blob_sha": "e169f53103f0cc870fb0ffdd4b64c8405b7648e0",
+        "sha256": "052fc1d71defba9d83df39d6f4fc1b691cdefba257afa0470b7c3314f82ceb5e"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G001/approved-panel.png",
+        "package_relative_portrait": "CHAR-G001/portrait.png"
+      }
+    },
+    {
+      "id": "CHAR-G002",
+      "name": "老陳",
+      "english_name": "Chan",
+      "role": "資深同事，重經驗人情，偶爾守舊，亦務實",
+      "age": "約55–60歲",
+      "appearance": "灰白側梳短髮、圓潤笑臉、棕米色針織背心、粉米格仔恤衫、深棕長褲、手錶",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "開懷大笑",
+        "認真",
+        "點頭",
+        "擔憂",
+        "得戚",
+        "無奈"
+      ],
+      "default_actions": [
+        "雙手抱胸微笑",
+        "點頭、擺手",
+        "向同事解釋",
+        "沉思或無奈"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon senior East Asian male office coworker, swept-back gray hair, warm round face, tan knitted vest over pink beige checked shirt, brown trousers, dark watch",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G002/preview.webp",
+        "width": 120,
+        "height": 133,
+        "git_blob_sha": "b651aa32944c0f0728c422efafeb50ce465f2550",
+        "sha256": "7b2c071e03a186de96186060a88655583ae17a12518c2aa41f57cb4bfdb4633b"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G002/approved-panel.png",
+        "package_relative_portrait": "CHAR-G002/portrait.png"
+      }
+    },
+    {
+      "id": "CHAR-G003",
+      "name": "梁主任",
+      "english_name": "Ms. Leung",
+      "role": "主管，重視規範、效率與責任，兼顧團隊及上層壓力",
+      "age": "約45歲",
+      "appearance": "深棕色齊下巴短髮、粉玫瑰色外套、米白上衣、黑色長褲、低跟鞋、珍珠耳飾",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "微笑",
+        "嚴肅",
+        "思考",
+        "不滿",
+        "鼓勵",
+        "滿意"
+      ],
+      "default_actions": [
+        "雙手抱胸",
+        "俐落手勢指示",
+        "認真聆聽",
+        "微笑鼓勵"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon East Asian female office manager around 45, dark brown chin-length bob, dusty rose blazer, cream blouse, black trousers, low heels, small pearl earrings",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G003/preview.webp",
+        "width": 120,
+        "height": 136,
+        "git_blob_sha": "22c592de369e57fd0665066dced427960fd2a300",
+        "sha256": "543d61cf08feb9d6bf3290c62d23671a324e7fa8b57c21817001ebe5199b376f"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G003/approved-panel.png",
+        "package_relative_portrait": "CHAR-G003/portrait.png"
+      }
+    },
+    {
+      "id": "CHAR-G004",
+      "name": "阿杰",
+      "english_name": "Jay",
+      "role": "跨部門同事，聰明靈活、衡量部門利益，亦能合作",
+      "age": "約35歲",
+      "appearance": "黑棕色立體短髮、濃眉、淺灰藍恤衫、深藍領帶、黑色長褲、深色腕錶",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "自信",
+        "有計",
+        "驚訝",
+        "質疑",
+        "得意",
+        "尷尬"
+      ],
+      "default_actions": [
+        "自信指向",
+        "聳肩、挑眉",
+        "與同事商議",
+        "尷尬停頓"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon East Asian male cross-team coworker around 35, dark styled swept-up short hair, strong eyebrows, light gray blue shirt, navy tie, black trousers, dark wristwatch",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G004/preview.webp",
+        "width": 119,
+        "height": 136,
+        "git_blob_sha": "fc990384cf6b2424de40c29b5f5f69cb92cb7378",
+        "sha256": "c39c57f90b614aa89efb2c835fd479348b612763caeeca5666a6495a27a86ae2"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G004/approved-panel.png",
+        "package_relative_portrait": "CHAR-G004/portrait.png"
+      }
+    },
+    {
+      "id": "CHAR-G005",
+      "name": "小晴",
+      "english_name": "Ching",
+      "role": "年輕行政同事，積極學習，細心，偶爾緊張",
+      "age": "約25歲",
+      "appearance": "棕色高馬尾、自然瀏海、奶油色針織上衣、灰色長褲、白鞋、無標記深色記事簿",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "開心",
+        "專注",
+        "緊張",
+        "驚喜",
+        "思考",
+        "感動"
+      ],
+      "default_actions": [
+        "抱記事簿",
+        "舉手提問",
+        "專注核對",
+        "驚喜或緊張後點頭"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon young adult East Asian female office clerk around 25, brown high ponytail and side-swept fringe, cream knit top, gray trousers, white sneakers, plain dark notebook",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G005/preview.webp",
+        "width": 120,
+        "height": 135,
+        "git_blob_sha": "5ff27b3fdb7d8d44bca82c1f6b8c420fdef0a6ae",
+        "sha256": "270ae2ecb87ff65eed7127c5f813a5307b4b4f2e805789bf6f8da24473573508"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G005/approved-panel.png",
+        "package_relative_portrait": "CHAR-G005/portrait.png"
+      }
+    },
+    {
+      "id": "CHAR-G006",
+      "name": "阿懶",
+      "english_name": "Lazy",
+      "role": "隨和佛系、慢節奏、幽默，偶爾逃避亦能簡化工作",
+      "age": "約40歲",
+      "appearance": "黑棕色鬈短髮、圓潤臉及身形、橄欖綠連帽外套、灰白T恤、卡其長褲、藍色鞋、深藍耳機",
+      "appearance_status": "APPROVED",
+      "motion_direction_status": "APPROVED",
+      "voice_status": "PENDING",
+      "rendered_motion_status": "NOT_RUN",
+      "expressions": [
+        "放鬆",
+        "發呆",
+        "驚訝",
+        "搞笑",
+        "偷懶",
+        "睡眼惺忪"
+      ],
+      "default_actions": [
+        "伸懶腰、雙手枕頭",
+        "發呆或聳肩",
+        "慢慢摘耳機",
+        "靈機一觸或搞笑反應"
+      ],
+      "still_identity_prompt": "Original cinematic 3D cartoon East Asian male office coworker around 40, short curly dark hair, round friendly face and stout build, olive green hoodie, gray white T-shirt, khaki trousers, blue sneakers, dark blue headphones",
+      "negative_prompt": "No real organization identifiers, logos, badges, text, watermark, real interfaces, real documents, face drift, clothing drift, extra people or deformed hands.",
+      "preview": {
+        "path": "characters/CHAR-G006/preview.webp",
+        "width": 120,
+        "height": 136,
+        "git_blob_sha": "45513e86f033b3faa2906ce466bec5a1363b435f",
+        "sha256": "b1c4ddc5e1767ebedcfee2c710cba1f37eb36cb231f0f07f0acbcdf96cf8cff4"
+      },
+      "full_reference": {
+        "package_relative_panel": "CHAR-G006/approved-panel.png",
+        "package_relative_portrait": "CHAR-G006/portrait.png"
+      }
+    }
+  ]
+}

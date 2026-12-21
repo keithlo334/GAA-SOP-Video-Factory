@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2.0",
+  "episode_id": "",
+  "revision": "v001",
+  "status": "DRAFT",
+  "mode": "MOTION",
+  "owner": {
+    "preproduction": "ChatGPT",
+    "postproduction": "Muse"
+  },
+  "character_registry_version": "1.2.0",
+  "approved_reference_package_verified": false,
+  "disclosure_status": "NOT_RUN",
+  "voice_approval_status": "PENDING",
+  "source_status": "NOT_RUN",
+  "expected_shots": 6,
+  "target_duration_seconds": 48,
+  "shots": [],
+  "deliverables": {
+    "script": "",
+    "storyboard": "",
+    "dialogue": "",
+    "subtitles_srt": "",
+    "edit_timeline": "",
+    "manifest": "",
+    "preproduction_qa": ""
+  },
+  "required_shot_fields": [
+    "id",
+    "start_seconds",
+    "end_seconds",
+    "character_ids",
+    "action",
+    "motion_start_state",
+    "motion_end_state",
+    "motion_prompt",
+    "image_path",
+    "image_sha256",
+    "image_qa",
+    "clip_path",
+    "clip_sha256",
+    "actual_clip_duration_seconds",
+    "clip_qa",
+    "dialogue",
+    "subtitle",
+    "continuity"
+  ],
+  "still_only_user_approved": false,
+  "muse_return": {
+    "render_path": "",
+    "media_metadata": "",
+    "audio_license_evidence": "",
+    "subtitle_sync_qa": "NOT_RUN",
+    "full_playback_qa": "NOT_RUN"
+  },
+  "release_approved": false
+}

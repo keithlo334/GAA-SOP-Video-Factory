@@ -1,3 +1,7 @@
+# Historical — superseded by CHARACTER_BIBLE_V1.2.md
+
+只供歷史參考，勿用舊外觀生成。
+
 # Character Bible V1.0
 六人皆虛構；主角原造型已認可，乾淨參考待核對。五配角定位認可、外觀待認可；全部聲線待試聽及授權。
 | ID | 人物 | 核心定位 | 外觀 |
