@@ -1,4 +1,4 @@
-# Agent 執行規則 V1.2.0
+# Agent 執行規則 V1.3.0
 
 - 任務開始讀本 Repo 的 CURRENT.md、SOP/PRODUCTION.md、SOP/QA_AND_RELEASE.md；行政內容另在受控環境讀取上游現行 AGENTS.md / CURRENT.md，核對現行快照及 Notion 唯讀相關紀錄。上游位置由受控設定提供，本 Repo 不記錄內部網址。
 - 上游規則優先；原始紀錄永久唯讀。未核實行政內容只可作分析草稿；法律、權限、保密及正式行政程序須核實澳門官方規範及有效書面指示。衝突不得自行補全。
@@ -15,3 +15,6 @@
 
 ## V1.2 Office Stories 工序與角色
 使用者已批准六位虛構角色造型及動作方向；讀 CHARACTER_BIBLE_V1.2.md、characters/character-registry.json、characters/MOTION_LIBRARY.md、characters/CONSISTENCY_RULES.md、MUSE_HANDOFF.md。ChatGPT擁有前期創作、逐鏡圖像及動態設計/生成（如已授權可用）；Muse只負責後期。若缺工具或圖像則交實際已有部分，不能宣稱完整製片。允許公開本Repo獲使用者明確批准、無內部識別的虛構角色預覽，其他實際劇本、工作素材及原始資料仍禁止提交。角色預覽為低解像度裁切；正式參考使用另行交接的完整圖庫。main未變更。
+
+## V1.3.0 — Drive 方案 B（由第二集起）
+先讀 MUSE_HANDOFF.md、grill.me.md 及狀態模板。此節和V1.3交接SOP優先於舊版動態執行與交接規則；原創作、安全與角色規則不變。ChatGPT負責選題、劇本、分鏡、獨立圖、動作設計、字幕、時間軸、前期QA。Muse按已核准圖片及動作執行動畫（如有授權工具），再做後期，不重創內容。FLOW_INPUT模式有N張合格獨立圖及N組動作指令即可交接，不要求前期已有clips；CLIPS_READY模式則需要實際N段已驗收clips。缺圖、缺件、未驗證manifest或缺READY不可開工。免費工序可自主；扣點、未知費用、付費重試、權限、披露、聲線及發布須事先批准。未批准不得視為同意。按episode_id/revision/manifest SHA-256去重；ChatGPT與Muse各寫自己的狀態，已READY版本凍結、修正另建版本。Drive資料夾位置由受控設定提供，不在Repo記錄私人網址。Muse定期監察需由自身環境設定與實測，不宣稱已啟用。先自主解決可逆問題，記錄待問事項；最後每次只問最重要一條，附推薦答案及原因，硬閘門不得延後。

@@ -1,5 +1,10 @@
 # Changelog
 
+## V1.3.0 — 2026-12-22 (candidate)
+- 方案B：Drive作交接中心，第二集起實施，第一集保留原流程。
+- FLOW_INPUT與CLIPS_READY雙模式；分離前期與Muse狀態、最後發布READY、雜湊防重複、付費硬閘門。
+- Grill Me集中問題機制及Muse執行指令。排程、動畫、後期及回寫未實機驗收。未合併main。
+
 ## V1.2.0 — 2026-12-21 (candidate)
 - 記錄六人造型、表情及動作方向批准；修正生成板ID與服裝描述，canonical IDs不變。
 - 新增六張原認可板肖像預覽、registry、Motion Library、一致性規則；全尺寸裁切參考包另交使用者。

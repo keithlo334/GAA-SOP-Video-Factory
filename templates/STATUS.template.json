@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.3.0",
+  "episode_id": "",
+  "revision": "",
+  "owner": "ChatGPT",
+  "status": "DRAFT",
+  "mode": "FLOW_INPUT",
+  "ready_for_muse": false,
+  "blocking_issues": [],
+  "next_action": "",
+  "updated_at": "",
+  "paid_generation_approved": false,
+  "release_approved": false
+}

@@ -1,0 +1,14 @@
+{
+  "episode_id": "",
+  "revision": "",
+  "manifest_sha256": "",
+  "tool": "",
+  "shots": [],
+  "estimated_credits": null,
+  "estimated_currency_cost": null,
+  "currency": null,
+  "retry": false,
+  "approval_status": "PENDING",
+  "approval_ref": null,
+  "approved_limit": null
+}

@@ -1,0 +1,2 @@
+# Muse 執行指令 V1.3
+讀AGENTS、CURRENT、MUSE_HANDOFF、grill.me、角色庫。從第二集起使用受控Drive交接；驗證讀取及既有授權的寫入能力，不擴大共享。自行設定單一監察任務（建議15分鐘）並回報實測證據。僅處理READY且狀態及完整manifest匹配的版本；去重及鎖定；FLOW_INPUT按圖與動作執行動畫，CLIPS_READY直接後期。免費工序自動；扣點、未知費用及付費重試先交cost_request。不得改創作；缺陷退回。按同集同版回傳實際影片與QA，聲線未認可只出無人聲/合法音樂預覽。正式發布另批。集中問題按Grill Me執行。

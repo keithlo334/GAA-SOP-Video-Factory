@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.3.0",
+  "episode_id": "",
+  "revision": "",
+  "owner": "Muse",
+  "manifest_sha256": "",
+  "job_key": "",
+  "status": "WAITING",
+  "cost_approval_ref": null,
+  "actual_cost": null,
+  "blocking_issues": [],
+  "output_files": [],
+  "updated_at": ""
+}
